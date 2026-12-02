@@ -1,0 +1,18 @@
+
+# Konfigurasi sensitif
+config/database.php
+config/payroll.php
+.env
+
+# Data hasil generate
+storage/spkl/*
+!storage/spkl/.htaccess
+!storage/spkl/index.php
+
+# File sementara
+*.log
+*.tmp
+
+# Backup database
+*.sql
+*.bak
